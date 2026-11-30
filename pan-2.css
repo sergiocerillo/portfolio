@@ -1,5 +1,6 @@
 :root {
-  --pan-blue: #4ECDA0;
+  --pan-blue: #E85D97;
+  --pan-green: #4ECDA0;
   --pan-deep: #14161B;
   --pan-ink: #ECE8DE;
   --pan-muted: #ABA9A0;
@@ -14,12 +15,14 @@ body { margin: 0; color: var(--pan-ink); background: var(--pan-deep); font-famil
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 .pan2-shell { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
-.pan2-nav { display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 0; font-size: .85rem; }
+.pan2-header { position: sticky; top: 0; z-index: 20; background: rgba(20, 22, 27, .88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--pan-line); }
+.pan2-nav { display: flex; align-items: center; justify-content: space-between; height: 68px; font-size: .85rem; }
 .pan2-brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.3rem; }
 .pan2-brand span { color: var(--pan-blue); }
 .pan2-nav__links { display: flex; gap: 1.3rem; color: var(--pan-muted); }
 .pan2-nav__links a:hover { color: var(--pan-blue); }
-.pan2-back { color: var(--pan-blue); font-weight: 700; }
+.pan2-back { color: var(--pan-ink); font-weight: 700; border: 1px solid var(--pan-line); border-radius: 4px; padding: .5rem 1rem; transition: color .2s ease, border-color .2s ease; }
+.pan2-back:hover { color: var(--pan-blue); border-color: var(--pan-blue); }
 .pan2-hero { background: var(--pan-deep); color: #fff; padding: 6rem 0 5rem; }
 .pan2-kicker { color: var(--pan-blue); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .pan2-hero h1 { max-width: 900px; margin: 1.2rem 0; font-size: clamp(2.8rem, 7vw, 6.5rem); line-height: .98; letter-spacing: -.07em; }
@@ -56,11 +59,12 @@ a { color: inherit; text-decoration: none; }
 .pan2-result { padding: 1.2rem; border-top: 3px solid var(--pan-blue); background: var(--pan-surface); }
 .pan2-result strong { display: block; margin-bottom: .4rem; }
 .pan2-result span { color: var(--pan-muted); font-size: .85rem; }
-.pan2-quote { padding: 5rem 0; background: var(--pan-blue); color: #fff; }
+.pan2-quote { padding: 5rem 0; background: var(--pan-blue); color: #14161B; }
 .pan2-quote blockquote { max-width: 900px; margin: 0 auto; font-family: var(--pan-serif); font-size: clamp(2rem, 4vw, 4rem); line-height: 1.05; text-align: center; }
 .pan2-footer { padding: 3rem 0; border-top: 1px solid var(--pan-line); }
 .pan2-footer__row { display: flex; justify-content: space-between; gap: 1rem; }
 .pan2-footer a { color: var(--pan-blue); font-weight: 700; }
+.pan2-footer { background: var(--pan-deep); }
 @media (max-width: 760px) {
   .pan2-shell { padding: 0 20px; }
   .pan2-nav__links { display: none; }
