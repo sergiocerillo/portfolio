@@ -119,7 +119,7 @@
   /* ---------------------------------------------
      Navegação lateral dos cases
   --------------------------------------------- */
-  if ('IntersectionObserver' in window && caseRailLinks.length) {
+  if (caseRailLinks.length) {
     const caseSections = [...caseRailLinks]
       .map((link) => document.querySelector(link.getAttribute('href')))
       .filter(Boolean);
@@ -133,19 +133,27 @@
       });
     };
 
-    if (caseSections.length) {
-      setCaseActive(caseSections[0].id);
-      const caseObserver = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((entry) => entry.isIntersecting)
-            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-          if (visible[0]) setCaseActive(visible[0].target.id);
-        },
-        { rootMargin: '-28% 0px -58% 0px', threshold: 0 }
-      );
-      caseSections.forEach((section) => caseObserver.observe(section));
-    }
+    const updateCaseActive = () => {
+      const marker = window.scrollY + Math.min(window.innerHeight * .32, 260);
+      let activeSection = caseSections[0];
+
+      caseSections.forEach((section) => {
+        const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+        if (sectionTop <= marker) activeSection = section;
+      });
+
+      if (activeSection) setCaseActive(activeSection.id);
+    };
+
+    caseRailLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setCaseActive(link.getAttribute('href').slice(1));
+      });
+    });
+
+    window.addEventListener('scroll', updateCaseActive, { passive: true });
+    window.addEventListener('resize', updateCaseActive);
+    updateCaseActive();
   }
 
   /* ---------------------------------------------

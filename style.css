@@ -1314,6 +1314,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .pan2-meta dd { margin: .35rem 0 0; color: var(--ink); font-weight: 600; }
 .pan2-meta > div:nth-child(even) dd { color: var(--accent-2); }
 .pan2-section { padding: 6rem 0; background: var(--bg); }
+.pan2-section[id] { scroll-margin-top: 92px; }
 .pan2-section--soft { background: var(--bg-alt); }
 .pan2-section__grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 5rem; }
 .pan2-section__label { color: var(--accent); font-family: var(--font-mono); font-size: .75rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
