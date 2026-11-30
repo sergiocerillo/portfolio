@@ -6,14 +6,39 @@
 <meta name="description" content="Case de front-end e UX para apresentar cursos de pós-graduação do Instituto Mauá de Tecnologia.">
 <link rel="canonical" href="https://sergiocerillo.github.io/portfolio/maua.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Instituto Mauá de Tecnologia — Case | Sérgio Cerillo"><meta property="og:description" content="Uma experiência mobile first para apresentar dezenas de cursos de pós-graduação."><meta property="og:url" content="https://sergiocerillo.github.io/portfolio/maua.html"><meta property="og:image" content="https://sergiocerillo.github.io/portfolio/imgs/projects/maua.png"><meta property="og:locale" content="pt_BR">
-<link rel="icon" href="imgs/favicon.ico"><link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="pan2-shell pan2-nav"><a class="pan2-brand" href="index.html">SC<span>.</span></a><nav class="pan2-nav__links" aria-label="Navegação do case"><a href="#contexto">Contexto</a><a href="#processo">Processo</a><a href="#resultado">Resultado</a></nav><a class="pan2-back" href="index.html#projetos">Voltar aos projetos</a></div></header>
-<main>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="index.html#topo" class="nav__brand">SC<span class="nav__brand-dot">.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#skills">Habilidades</a></li>
+      <li><a href="index.html#experiencia">Experiência</a></li>
+      <li><a href="index.html#projetos">Projetos</a></li>
+      <li><a href="index.html#escrita">Escrita</a></li>
+      <li><a href="index.html#contato" class="nav__cta">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="conteudo">
 <section class="pan2-hero"><div class="pan2-shell"><p class="pan2-kicker">Case study · Front-End · Mobile first</p><h1>Organizar escolhas sem perder a <em>clareza.</em></h1><p class="pan2-hero__lead">Uma experiência para apresentar dezenas de cursos de pós-graduação do Instituto Mauá de Tecnologia em uma única jornada.</p><dl class="pan2-meta"><div><dt>Cliente</dt><dd>Instituto Mauá</dd></div><div><dt>Papel</dt><dd>Front-End</dd></div><div><dt>Abordagem</dt><dd>Mobile first</dd></div><div><dt>Foco</dt><dd>Conteúdo e conversão</dd></div></dl></div></section>
 <section class="pan2-section" id="contexto"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">01 · Contexto</span><h2>Muitos cursos. Uma decisão importante.</h2></div><div class="pan2-section__copy"><p>O desafio era apresentar dezenas de opções de pós-graduação sem transformar a página em um catálogo difícil de explorar.</p><p>A solução precisava funcionar bem no mobile, organizar as informações por prioridade e ajudar o usuário a comparar possibilidades com menos esforço.</p><p>O projeto partiu de uma estrutura pensada para leitura rápida, com foco em clareza, responsividade e manutenção.</p></div></div></section>
 <section class="pan2-section pan2-section--soft" id="processo"><div class="pan2-shell"><span class="pan2-section__label">02 · Processo</span><h2>Conteúdo, grid e responsividade como uma mesma decisão.</h2><div class="pan2-work"><article><span class="pan2-work__number">01</span><h3>Estrutura</h3><p>Organização das informações essenciais de cada curso e suas prioridades.</p></article><article><span class="pan2-work__number">02</span><h3>Mobile first</h3><p>Priorização da leitura, navegação e conversão em telas menores.</p></article><article><span class="pan2-work__number">03</span><h3>Interface</h3><p>Aplicação do layout com componentes consistentes e escaláveis.</p></article><article><span class="pan2-work__number">04</span><h3>Desenvolvimento</h3><p>Implementação front-end com foco em manutenção, desempenho e consistência.</p></article></div><figure class="pan2-visual"><img src="imgs/projects/maua.png" alt="Imagem do projeto Instituto Mauá de Tecnologia" width="1244" height="624"></figure></div></section>
 <section class="pan2-section" id="resultado"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">03 · Resultado</span><h2>Mesmo quando o layout muda, o conceito permanece.</h2></div><div class="pan2-section__copy"><p>O projeto reforçou meu entendimento de que um bom front-end não é apenas a reprodução de uma tela. É a construção de uma estrutura capaz de sustentar conteúdo, mudanças e diferentes contextos de uso.</p></div></div></section>
 </main><footer class="pan2-footer"><div class="pan2-shell pan2-footer__row"><span>© Sérgio Cerillo</span><a href="index.html#projetos">Ver outros projetos →</a></div></footer>
-</body></html>
+<script src="script.js"></script>
+</body>
+</html>

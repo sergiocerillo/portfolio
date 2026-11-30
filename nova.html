@@ -6,14 +6,39 @@
 <meta name="description" content="Case de front-end da Nova Chevrolet, com grid de estoque, filtros e microinterações sem frameworks JavaScript.">
 <link rel="canonical" href="https://sergiocerillo.github.io/portfolio/nova.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Nova Chevrolet — Case | Sérgio Cerillo"><meta property="og:description" content="Uma experiência de estoque feita com HTML, CSS e JavaScript."><meta property="og:url" content="https://sergiocerillo.github.io/portfolio/nova.html"><meta property="og:image" content="https://sergiocerillo.github.io/portfolio/imgs/projects/nova.png"><meta property="og:locale" content="pt_BR">
-<link rel="icon" href="imgs/favicon.ico"><link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="pan2-shell pan2-nav"><a class="pan2-brand" href="index.html">SC<span>.</span></a><nav class="pan2-nav__links" aria-label="Navegação do case"><a href="#contexto">Contexto</a><a href="#solucao">Solução</a><a href="#resultado">Resultado</a></nav><a class="pan2-back" href="index.html#projetos">Voltar aos projetos</a></div></header>
-<main>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="index.html#topo" class="nav__brand">SC<span class="nav__brand-dot">.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#skills">Habilidades</a></li>
+      <li><a href="index.html#experiencia">Experiência</a></li>
+      <li><a href="index.html#projetos">Projetos</a></li>
+      <li><a href="index.html#escrita">Escrita</a></li>
+      <li><a href="index.html#contato" class="nav__cta">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="conteudo">
 <section class="pan2-hero"><div class="pan2-shell"><p class="pan2-kicker">Case study · Front-End · HTML, CSS e JavaScript</p><h1>Uma experiência de estoque feita para <em>decidir.</em></h1><p class="pan2-hero__lead">Como transformar uma grade de veículos, filtros e microinterações em uma jornada mais clara para quem procura um carro.</p><dl class="pan2-meta"><div><dt>Cliente</dt><dd>Nova Chevrolet</dd></div><div><dt>Papel</dt><dd>Front-End</dd></div><div><dt>Stack</dt><dd>HTML, CSS e JS</dd></div><div><dt>Foco</dt><dd>Busca e conversão</dd></div></dl></div></section>
 <section class="pan2-section" id="contexto"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">01 · Contexto</span><h2>Encontrar um carro também é organizar informação.</h2></div><div class="pan2-section__copy"><p>A camada de front-end precisava suportar uma grande quantidade de veículos, diferentes critérios de busca e uma leitura rápida em desktop e mobile.</p><p>O projeto foi desenvolvido sem framework JavaScript, o que exigiu atenção especial à estrutura, performance e comportamento dos componentes.</p></div></div></section>
 <section class="pan2-section pan2-section--soft" id="solucao"><div class="pan2-shell"><span class="pan2-section__label">02 · Solução</span><h2>Grid, filtros e microinterações trabalhando juntos.</h2><div class="pan2-work"><article><span class="pan2-work__number">01</span><h3>Grid de estoque</h3><p>Cards organizados para facilitar a comparação entre veículos.</p></article><article><span class="pan2-work__number">02</span><h3>Filtros de busca</h3><p>Critérios de seleção para reduzir o esforço de encontrar uma opção.</p></article><article><span class="pan2-work__number">03</span><h3>Performance</h3><p>Carregamento e comportamento pensados para a navegação real.</p></article><article><span class="pan2-work__number">04</span><h3>Microinterações</h3><p>Feedback visual para orientar ações e estados da interface.</p></article></div><figure class="pan2-visual"><img src="imgs/projects/nova.png" alt="Imagem do projeto Nova Chevrolet" width="1244" height="624"></figure></div></section>
 <section class="pan2-section" id="resultado"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">03 · Resultado</span><h2>HTML e CSS também podem sustentar experiências complexas.</h2></div><div class="pan2-section__copy"><p>O projeto reforçou como uma base front-end bem estruturada pode entregar clareza, velocidade e consistência sem depender de um framework.</p></div></div></section>
 </main><footer class="pan2-footer"><div class="pan2-shell pan2-footer__row"><span>© Sérgio Cerillo</span><a href="index.html#projetos">Ver outros projetos →</a></div></footer>
-</body></html>
+<script src="script.js"></script>
+</body>
+</html>

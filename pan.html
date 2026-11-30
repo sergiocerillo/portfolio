@@ -19,8 +19,26 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="pan2-header"><div class="pan2-shell pan2-nav"><a class="pan2-brand" href="index.html">SC<span>.</span></a><nav class="pan2-nav__links" aria-label="Navegação do case"><a href="#contexto">Contexto</a><a href="#iniciativas">Iniciativas</a><a href="#processo">Processo</a><a href="#resultados">Resultados</a></nav><a class="pan2-back" href="index.html#projetos">Voltar aos projetos</a></div></header>
-<main>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="index.html#topo" class="nav__brand">SC<span class="nav__brand-dot">.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#skills">Habilidades</a></li>
+      <li><a href="index.html#experiencia">Experiência</a></li>
+      <li><a href="index.html#projetos">Projetos</a></li>
+      <li><a href="index.html#escrita">Escrita</a></li>
+      <li><a href="index.html#contato" class="nav__cta">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="conteudo">
   <section class="pan2-hero"><div class="pan2-shell"><p class="pan2-kicker">Case study · Product Design · 2 anos</p><h1>De um rebranding para uma experiência <em>mais útil.</em></h1><p class="pan2-hero__lead">Como a atualização das páginas do Banco PAN evoluiu para uma frente de produto envolvendo SEO, CRO, conteúdo, Design System e jornadas dentro do app.</p><dl class="pan2-meta"><div><dt>Cliente</dt><dd>Banco PAN</dd></div><div><dt>Papel</dt><dd>UX/UI e Product Design</dd></div><div><dt>Frentes</dt><dd>Site, blog e app</dd></div><div><dt>Colaboração</dt><dd>CX, PO, Engenharia e Marketing</dd></div></dl></div></section>
   <section class="pan2-section" id="contexto"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">01 · Contexto</span><h2>O ponto de partida era visual. O desafio era sistêmico.</h2></div><div class="pan2-section__copy"><p>Cheguei ao projeto durante um rebranding total da marca. Inicialmente, minha atuação seria atualizar as páginas do site. Conforme o trabalho avançou, começaram a aparecer conflitos de design, usabilidade, conteúdo e arquitetura.</p><p>O objetivo deixou de ser apenas aplicar uma nova identidade visual. Passamos a trabalhar para reduzir a quantidade de páginas, tornar os fluxos mais atraentes e dar um propósito claro para cada ponto de contato.</p><p>Ao mesmo tempo, precisávamos trabalhar com um Design System já criado e testado pelo banco, além de lidar com uma comunicação limitada com algumas equipes do cliente.</p></div></div></section>
   <section class="pan2-section pan2-section--soft"><div class="pan2-shell"><div class="pan2-intro"><span class="pan2-section__label">02 · Objetivos</span><h2>Transformar páginas em jornadas.</h2><p>O plano de ação foi construído a partir de benchmarks, conversas com Marketing e SEO, pesquisas internas e observação das dúvidas dos usuários nas redes sociais.</p></div><ul class="pan2-list"><li>Reduzir a fragmentação do site</li><li>Criar fluxos com mais propósito</li><li>Melhorar SEO e descoberta orgânica</li><li>Apoiar conversão e CRO</li><li>Conectar site e app</li><li>Evoluir o Design System</li></ul><figure class="pan2-visual"><img src="imgs/projects/pan.png" alt="Imagem de apresentação do Banco PAN" width="1244" height="624"><figcaption class="pan2-caption">O desafio envolvia diferentes canais, produtos e momentos da jornada.</figcaption></figure></div></section>
@@ -30,6 +48,7 @@
   <section class="pan2-quote"><div class="pan2-shell"><blockquote>“O maior resultado foi transformar uma demanda de rebranding em uma agenda contínua de evolução do produto.”</blockquote></div></section>
 </main>
 <footer class="pan2-footer"><div class="pan2-shell pan2-footer__row"><span>© Sérgio Cerillo</span><a href="index.html#projetos">Ver outros projetos →</a></div></footer>
+<script src="script.js"></script>
 </body>
 </html>
 

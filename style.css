@@ -1251,23 +1251,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
    CASE STUDIES — shared visual system
    Uses the same tokens, typography and dark identity as home.
 ========================================================= */
-.pan2-header,
-body > header:has(.pan2-nav) {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: rgba(20, 22, 27, .88);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
-}
 .pan2-shell { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
-.pan2-nav { display: flex; align-items: center; justify-content: space-between; height: 68px; font-size: .85rem; }
-.pan2-brand { font-family: var(--font-mono); font-weight: 600; font-size: 1.1rem; letter-spacing: 0; }
-.pan2-brand span { color: var(--accent); }
-.pan2-nav__links { display: flex; gap: 1.3rem; color: var(--ink-dim); font-family: var(--font-mono); }
-.pan2-nav__links a:hover { color: var(--accent); }
-.pan2-back { color: var(--ink); font-family: var(--font-mono); font-weight: 500; border: 1px solid var(--line-strong); border-radius: var(--radius-s); padding: .5rem 1rem; transition: color .2s var(--ease), border-color .2s var(--ease); }
-.pan2-back:hover { color: var(--accent); border-color: var(--accent); }
 .pan2-hero { background: var(--bg); color: var(--ink); padding: 6rem 0 5rem; }
 .pan2-kicker { color: var(--accent); font-family: var(--font-mono); font-size: .75rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
 .pan2-hero h1 { max-width: 900px; margin: 1.2rem 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(2.8rem, 7vw, 6.5rem); line-height: .98; letter-spacing: -.05em; }
@@ -1311,7 +1295,6 @@ body > header:has(.pan2-nav) {
 .pan2-footer a { color: var(--accent-2); font-family: var(--font-mono); font-weight: 500; }
 @media (max-width: 760px) {
   .pan2-shell { padding: 0 24px; }
-  .pan2-nav__links { display: none; }
   .pan2-hero { padding: 4rem 0; }
   .pan2-meta, .pan2-results { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
   .pan2-section__grid { display: block; }

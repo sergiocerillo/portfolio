@@ -6,15 +6,40 @@
 <meta name="description" content="Case de UX e front-end da Gati Consultoria, sobre arquitetura, comunicação e desenvolvimento em WordPress.">
 <link rel="canonical" href="https://sergiocerillo.github.io/portfolio/gati.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Gati Consultoria — Case | Sérgio Cerillo"><meta property="og:description" content="Um projeto sobre arquitetura, comunicação e desenvolvimento de um site em WordPress."><meta property="og:url" content="https://sergiocerillo.github.io/portfolio/gati.html"><meta property="og:image" content="https://sergiocerillo.github.io/portfolio/imgs/projects/gati.png"><meta property="og:locale" content="pt_BR">
-<link rel="icon" href="imgs/favicon.ico"><link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="pan2-shell pan2-nav"><a class="pan2-brand" href="index.html">SC<span>.</span></a><nav class="pan2-nav__links" aria-label="Navegação do case"><a href="#contexto">Contexto</a><a href="#processo">Processo</a><a href="#aprendizados">Aprendizados</a></nav><a class="pan2-back" href="index.html#projetos">Voltar aos projetos</a></div></header>
-<main>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="index.html#topo" class="nav__brand">SC<span class="nav__brand-dot">.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#skills">Habilidades</a></li>
+      <li><a href="index.html#experiencia">Experiência</a></li>
+      <li><a href="index.html#projetos">Projetos</a></li>
+      <li><a href="index.html#escrita">Escrita</a></li>
+      <li><a href="index.html#contato" class="nav__cta">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="conteudo">
 <section class="pan2-hero"><div class="pan2-shell"><p class="pan2-kicker">Case study · UX e Front-End</p><h1>Quando o processo vira parte da <em>solução.</em></h1><p class="pan2-hero__lead">Um projeto de site para a Gati Consultoria que mostrou como alinhamento, comunicação e implementação caminham juntos.</p><dl class="pan2-meta"><div><dt>Cliente</dt><dd>Gati Consultoria</dd></div><div><dt>Papel</dt><dd>UX e Front-End</dd></div><div><dt>Entrega</dt><dd>WordPress</dd></div><div><dt>Foco</dt><dd>Arquitetura e interface</dd></div></dl></div></section>
 <section class="pan2-section" id="contexto"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">01 · Contexto</span><h2>Uma evolução que precisava começar pela estrutura.</h2></div><div class="pan2-section__copy"><p>Inicialmente, fui convidado para criar o layout e desenvolver o site. A proposta era evoluir a presença digital existente, mudando completamente o visual e tornando a experiência mais clara.</p><p>O site anterior era uma One Page. Ao entender o fluxo, percebi que separar o conteúdo em páginas distintas ajudaria a organizar a navegação e também a criar uma base melhor para SEO.</p><p>Antes do desenvolvimento, analisei referências de consultorias e defini um guia visual com cores, tipografia e grid. A ideia era evitar imagens genéricas e construir uma comunicação mais própria para a marca.</p></div></div></section>
 <section class="pan2-section pan2-section--soft" id="processo"><div class="pan2-shell"><span class="pan2-section__label">02 · Processo</span><h2>Design e desenvolvimento lado a lado.</h2><div class="pan2-work"><article><span class="pan2-work__number">01</span><h3>Arquitetura</h3><p>Separação da One Page em páginas com objetivos mais claros e uma navegação mais organizada.</p></article><article><span class="pan2-work__number">02</span><h3>Benchmark</h3><p>Pesquisa de referências para encontrar uma linguagem menos genérica e mais alinhada ao negócio.</p></article><article><span class="pan2-work__number">03</span><h3>Guia visual</h3><p>Definição de cores, tipografia e grid para orientar a implementação e futuras manutenções.</p></article><article><span class="pan2-work__number">04</span><h3>WordPress</h3><p>Desenvolvimento responsivo, estruturação das páginas e configuração da plataforma.</p></article></div><figure class="pan2-visual"><img src="imgs/projects/gati.png" alt="Imagem do projeto Gati Consultoria" width="1244" height="624"></figure></div></section>
 <section class="pan2-section" id="aprendizados"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">03 · Aprendizados</span><h2>Comunicação também é uma ferramenta de design.</h2></div><div class="pan2-section__copy"><p>Durante o projeto, o layout acabou sendo alterado por outra pessoa e recebi um arquivo em PSD com apenas a página inicial. Foi preciso transformar uma referência incompleta em um site funcional, criando as páginas restantes durante o desenvolvimento.</p><p>O principal aprendizado foi entender que wireframes, alinhamentos e checkpoints de aprovação precisam fazer parte do projeto desde o começo. Uma boa execução técnica não substitui expectativas compartilhadas.</p></div></div></section>
 <section class="pan2-quote"><div class="pan2-shell"><blockquote>“Um wireframe simples pode evitar uma grande frustração depois.”</blockquote></div></section>
 </main><footer class="pan2-footer"><div class="pan2-shell pan2-footer__row"><span>© Sérgio Cerillo</span><a href="index.html#projetos">Ver outros projetos →</a></div></footer>
-</body></html>
+<script src="script.js"></script>
+</body>
+</html>

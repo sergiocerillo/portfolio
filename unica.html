@@ -6,14 +6,39 @@
 <meta name="description" content="Case de front-end da Use Única, levando o comportamento de labels do Material Design para um formulário WordPress.">
 <link rel="canonical" href="https://sergiocerillo.github.io/portfolio/unica.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Use Única — Case | Sérgio Cerillo"><meta property="og:description" content="Um desafio de front-end para melhorar a clareza de formulários em WordPress."><meta property="og:url" content="https://sergiocerillo.github.io/portfolio/unica.html"><meta property="og:image" content="https://sergiocerillo.github.io/portfolio/imgs/projects/use.png"><meta property="og:locale" content="pt_BR">
-<link rel="icon" href="imgs/favicon.ico"><link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="pan2-shell pan2-nav"><a class="pan2-brand" href="index.html">SC<span>.</span></a><nav class="pan2-nav__links" aria-label="Navegação do case"><a href="#contexto">Contexto</a><a href="#solucao">Solução</a><a href="#aprendizado">Aprendizado</a></nav><a class="pan2-back" href="index.html#projetos">Voltar aos projetos</a></div></header>
-<main>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="index.html#topo" class="nav__brand">SC<span class="nav__brand-dot">.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#skills">Habilidades</a></li>
+      <li><a href="index.html#experiencia">Experiência</a></li>
+      <li><a href="index.html#projetos">Projetos</a></li>
+      <li><a href="index.html#escrita">Escrita</a></li>
+      <li><a href="index.html#contato" class="nav__cta">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="conteudo">
 <section class="pan2-hero"><div class="pan2-shell"><p class="pan2-kicker">Case study · Front-End · WordPress</p><h1>Uma pequena interação com grande impacto na <em>clareza.</em></h1><p class="pan2-hero__lead">Como adaptar o comportamento de labels e inputs do Material Design para um formulário real em Contact Form 7.</p><dl class="pan2-meta"><div><dt>Cliente</dt><dd>Use Única</dd></div><div><dt>Papel</dt><dd>Front-End</dd></div><div><dt>Stack</dt><dd>CSS e WordPress</dd></div><div><dt>Foco</dt><dd>Formulários e UX</dd></div></dl></div></section>
 <section class="pan2-section" id="contexto"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">01 · Contexto</span><h2>O formulário precisava explicar seu próprio estado.</h2></div><div class="pan2-section__copy"><p>O desafio era criar uma experiência de preenchimento mais clara dentro de uma estrutura existente, sem perder compatibilidade com WordPress e Contact Form 7.</p><p>A interface precisava mostrar quando o campo estava vazio, focado ou preenchido, mantendo a leitura simples para diferentes tamanhos de tela.</p></div></div></section>
 <section class="pan2-section pan2-section--soft" id="solucao"><div class="pan2-shell"><span class="pan2-section__label">02 · Solução</span><h2>Comportamento de interface usando CSS.</h2><div class="pan2-work"><article><span class="pan2-work__number">01</span><h3>Estados</h3><p>Definição dos comportamentos de foco, preenchimento e erro.</p></article><article><span class="pan2-work__number">02</span><h3>Labels</h3><p>Labels que se adaptam sem desaparecer nem competir com o conteúdo.</p></article><article><span class="pan2-work__number">03</span><h3>Compatibilidade</h3><p>Integração com a estrutura existente do formulário.</p></article><article><span class="pan2-work__number">04</span><h3>Responsividade</h3><p>Comportamento consistente em telas menores e maiores.</p></article></div><figure class="pan2-visual"><img src="imgs/projects/use.png" alt="Imagem do projeto Use Única" width="1244" height="625"></figure></div></section>
 <section class="pan2-section" id="aprendizado"><div class="pan2-shell pan2-section__grid"><div><span class="pan2-section__label">03 · Aprendizado</span><h2>Microinterações são parte do conteúdo.</h2></div><div class="pan2-section__copy"><p>O projeto reforçou que uma decisão pequena de front-end pode reduzir dúvidas, orientar o usuário e melhorar a percepção de qualidade de toda a experiência.</p></div></div></section>
 </main><footer class="pan2-footer"><div class="pan2-shell pan2-footer__row"><span>© Sérgio Cerillo</span><a href="index.html#projetos">Ver outros projetos →</a></div></footer>
-</body></html>
+<script src="script.js"></script>
+</body>
+</html>
