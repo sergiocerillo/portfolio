@@ -120,6 +120,8 @@
      Navegação lateral dos cases
   --------------------------------------------- */
   if (caseRailLinks.length) {
+    const caseRail = document.querySelector('.case-rail');
+    const caseQuote = document.querySelector('.pan2-quote');
     const caseSections = [...caseRailLinks]
       .map((link) => document.querySelector(link.getAttribute('href')))
       .filter(Boolean);
@@ -143,6 +145,12 @@
       });
 
       if (activeSection) setCaseActive(activeSection.id);
+      if (caseRail && caseQuote) {
+        caseRail.classList.toggle(
+          'is-hidden',
+          caseQuote.getBoundingClientRect().top <= window.innerHeight * .6
+        );
+      }
     };
 
     caseRailLinks.forEach((link) => {

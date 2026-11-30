@@ -1253,11 +1253,17 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 ========================================================= */
 .case-rail {
   position: fixed;
-  top: 50%;
+  top: 42%;
   left: max(18px, calc((100vw - var(--container)) / 2 - 132px));
   z-index: 30;
   width: 118px;
   transform: translateY(-50%);
+  transition: opacity .25s var(--ease), transform .25s var(--ease);
+}
+.case-rail.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-8px, -50%);
 }
 .case-rail__inner {
   display: flex;
