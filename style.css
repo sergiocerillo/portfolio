@@ -1246,3 +1246,77 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   .case-nav__grid { grid-template-columns: 1fr; }
   .case-nav__link--next { text-align: left; }
 }
+
+/* =========================================================
+   CASE STUDIES — shared visual system
+   Uses the same tokens, typography and dark identity as home.
+========================================================= */
+.pan2-header,
+body > header:has(.pan2-nav) {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(20, 22, 27, .88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.pan2-shell { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+.pan2-nav { display: flex; align-items: center; justify-content: space-between; height: 68px; font-size: .85rem; }
+.pan2-brand { font-family: var(--font-mono); font-weight: 600; font-size: 1.1rem; letter-spacing: 0; }
+.pan2-brand span { color: var(--accent); }
+.pan2-nav__links { display: flex; gap: 1.3rem; color: var(--ink-dim); font-family: var(--font-mono); }
+.pan2-nav__links a:hover { color: var(--accent); }
+.pan2-back { color: var(--ink); font-family: var(--font-mono); font-weight: 500; border: 1px solid var(--line-strong); border-radius: var(--radius-s); padding: .5rem 1rem; transition: color .2s var(--ease), border-color .2s var(--ease); }
+.pan2-back:hover { color: var(--accent); border-color: var(--accent); }
+.pan2-hero { background: var(--bg); color: var(--ink); padding: 6rem 0 5rem; }
+.pan2-kicker { color: var(--accent); font-family: var(--font-mono); font-size: .75rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.pan2-hero h1 { max-width: 900px; margin: 1.2rem 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(2.8rem, 7vw, 6.5rem); line-height: .98; letter-spacing: -.05em; }
+.pan2-hero h1 em { color: var(--accent); font-family: var(--font-display); font-weight: 500; }
+.pan2-hero__lead { max-width: 680px; color: var(--ink-dim); font-size: clamp(1.1rem, 2vw, 1.45rem); }
+.pan2-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 4rem; padding-top: 1.4rem; border-top: 1px solid var(--line-strong); }
+.pan2-meta dt { color: var(--muted); font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; }
+.pan2-meta dd { margin: .35rem 0 0; color: var(--ink); font-weight: 600; }
+.pan2-section { padding: 6rem 0; background: var(--bg); }
+.pan2-section--soft { background: var(--bg-alt); }
+.pan2-section__grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 5rem; }
+.pan2-section__label { color: var(--accent); font-family: var(--font-mono); font-size: .75rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.pan2-section h2 { margin: .6rem 0 1.4rem; font-family: var(--font-display); font-weight: 500; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.05; letter-spacing: -.04em; }
+.pan2-section p { color: var(--ink-dim); font-size: 1.05rem; }
+.pan2-section__copy p:first-child { margin-top: 0; }
+.pan2-intro { max-width: 780px; margin-bottom: 3rem; }
+.pan2-intro p { font-size: clamp(1.2rem, 2vw, 1.55rem); color: var(--ink); }
+.pan2-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.pan2-list li { padding: 1.2rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-card); color: var(--ink); font-weight: 600; }
+.pan2-list li::before { content: '→'; color: var(--accent-2); margin-right: .6rem; }
+.pan2-visual { margin: 3rem auto 0; max-width: 680px; }
+.pan2-visual img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius-m); box-shadow: 0 24px 60px rgba(0,0,0,.24); }
+.pan2-caption { margin-top: .7rem; color: var(--muted); font-family: var(--font-mono); font-size: .78rem; }
+.pan2-work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 2.5rem; }
+.pan2-work article { padding: 1.6rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-card); }
+.pan2-work__number { color: var(--accent); font-family: var(--font-mono); font-weight: 600; }
+.pan2-work h3 { margin: .8rem 0 .5rem; font-family: var(--font-display); font-weight: 500; font-size: 1.2rem; }
+.pan2-work p { margin: 0; font-size: .95rem; }
+.pan2-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; }
+.pan2-gallery figure { margin: 0; padding: .55rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-card); }
+.pan2-gallery img { width: auto; max-width: 100%; height: auto; margin: 0 auto; border-radius: calc(var(--radius-m) - 4px); }
+.pan2-gallery figcaption { padding: .7rem .3rem .2rem; color: var(--muted); font-family: var(--font-mono); font-size: .76rem; }
+.pan2-results { display: grid; grid-template-columns: repeat(5, 1fr); gap: .8rem; margin-top: 2.5rem; }
+.pan2-result { padding: 1.2rem; border-top: 3px solid var(--accent); background: var(--bg-card); }
+.pan2-result strong { display: block; margin-bottom: .4rem; color: var(--ink); }
+.pan2-result span { color: var(--ink-dim); font-size: .85rem; }
+.pan2-quote { padding: 5rem 0; background: var(--accent); color: var(--accent-ink); }
+.pan2-quote blockquote { max-width: 900px; margin: 0 auto; font-family: var(--font-display); font-size: clamp(2rem, 4vw, 4rem); line-height: 1.05; text-align: center; }
+.pan2-footer { padding: 3rem 0; background: var(--bg); border-top: 1px solid var(--line); }
+.pan2-footer__row { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); }
+.pan2-footer a { color: var(--accent-2); font-family: var(--font-mono); font-weight: 500; }
+@media (max-width: 760px) {
+  .pan2-shell { padding: 0 24px; }
+  .pan2-nav__links { display: none; }
+  .pan2-hero { padding: 4rem 0; }
+  .pan2-meta, .pan2-results { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+  .pan2-section__grid { display: block; }
+  .pan2-section__label { display: block; margin-bottom: 1rem; }
+  .pan2-list, .pan2-work, .pan2-gallery { grid-template-columns: 1fr; }
+  .pan2-gallery { max-width: 320px; margin-left: auto; margin-right: auto; }
+  .pan2-footer__row { flex-direction: column; }
+}
