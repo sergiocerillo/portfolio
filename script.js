@@ -23,6 +23,7 @@
   const navMenu = document.getElementById('navMenu');
   const sections = document.querySelectorAll('main section[id]');
   const navLinks = document.querySelectorAll('.nav__menu a[href^="#"]');
+  const caseRailLinks = document.querySelectorAll('[data-case-nav]');
   const revealEls = document.querySelectorAll('.reveal');
   const typedText = document.getElementById('typedText');
   const caret = document.getElementById('caret');
@@ -113,6 +114,38 @@
         navToggle.focus();
       }
     });
+  }
+
+  /* ---------------------------------------------
+     Navegação lateral dos cases
+  --------------------------------------------- */
+  if ('IntersectionObserver' in window && caseRailLinks.length) {
+    const caseSections = [...caseRailLinks]
+      .map((link) => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    const setCaseActive = (id) => {
+      caseRailLinks.forEach((link) => {
+        const isActive = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('is-active', isActive);
+        if (isActive) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    };
+
+    if (caseSections.length) {
+      setCaseActive(caseSections[0].id);
+      const caseObserver = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          if (visible[0]) setCaseActive(visible[0].target.id);
+        },
+        { rootMargin: '-28% 0px -58% 0px', threshold: 0 }
+      );
+      caseSections.forEach((section) => caseObserver.observe(section));
+    }
   }
 
   /* ---------------------------------------------
