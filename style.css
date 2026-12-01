@@ -335,13 +335,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   font-size: clamp(.95rem, 1.6vw, 1.15rem);
   margin-bottom: 1.6rem;
 }
-.hero__intro {
-  max-width: 620px;
-  color: var(--ink-dim);
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
-  line-height: 1.55;
-  margin-bottom: 2rem;
-}
 .hero__tagline {
   max-width: 46ch;
   font-size: clamp(1.05rem, 2vw, 1.3rem);
@@ -360,19 +353,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 @keyframes blink { 50% { opacity: 0; } }
 
 .hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.2rem; }
-.hero__proof {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .55rem;
-  color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: .72rem;
-}
-.hero__proof li {
-  padding: .35rem .65rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-}
 .hero__meta { }
 
 /* =========================================================
