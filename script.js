@@ -27,9 +27,6 @@
   const revealEls = document.querySelectorAll('.reveal');
   const typedText = document.getElementById('typedText');
   const caret = document.getElementById('caret');
-  const filterButtons = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-  const filterEmpty = document.getElementById('filterEmpty');
   const backToTop = document.getElementById('backToTop');
   const copyBtn = document.getElementById('copyEmailBtn');
   const copyLabel = document.getElementById('copyEmailLabel');
@@ -221,31 +218,6 @@
   } else if (caret) {
     caret.style.display = 'none';
   }
-
-  /* ---------------------------------------------
-     Filtro de projetos
-  --------------------------------------------- */
-  filterButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      filterButtons.forEach((b) => {
-        b.classList.remove('is-active');
-        b.setAttribute('aria-pressed', 'false');
-      });
-      btn.classList.add('is-active');
-      btn.setAttribute('aria-pressed', 'true');
-
-      const filter = btn.dataset.filter;
-      let visibleCount = 0;
-
-      projectCards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.category === filter;
-        card.hidden = !match;
-        if (match) visibleCount++;
-      });
-
-      if (filterEmpty) filterEmpty.hidden = visibleCount !== 0;
-    });
-  });
 
   /* ---------------------------------------------
      Copiar e-mail com feedback visual melhorado
