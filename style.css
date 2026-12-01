@@ -1327,9 +1327,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .pan2-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
 .pan2-list li { padding: 1.2rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-card); color: var(--ink); font-weight: 600; }
 .pan2-list li::before { content: '→'; color: var(--accent-2); margin-right: .6rem; }
-.pan2-visual { margin: 3rem auto 0; max-width: 680px; }
-.pan2-visual img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius-m); box-shadow: 0 24px 60px rgba(0,0,0,.24); }
-.pan2-caption { margin-top: .7rem; color: var(--muted); font-family: var(--font-mono); font-size: .78rem; }
 .pan2-work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 2.5rem; }
 .pan2-work article { padding: 1.6rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-card); transition: border-color .2s var(--ease), transform .2s var(--ease); }
 .pan2-work article:hover { border-color: var(--accent-2); transform: translateY(-3px); }
